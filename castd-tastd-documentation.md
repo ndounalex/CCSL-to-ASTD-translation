@@ -16,7 +16,7 @@ Dependencies
 
 Installation
 
-- Download [castd.jar](https://usherbrooke-my.sharepoint.com/:f:/g/personal/fram1801_usherbrooke_ca/EhFCgrM8H5VNlXsyXujgXnMBPXUpkPHQrrrIv4XKl8VBWg?e=FakTLF) in some directory *<dir>*
+- Download [castd.jar](https://github.com/ndounalex/ASTD-tools) in some directory *<dir>*
 
 Run cASTD
 
