@@ -9,14 +9,14 @@ TCS case study
 # cASTD and eASTD installation
 The installation procedure for eASTD and cASTD can be found in the [here](https://github.com/ndounalex/ASTD-tools).
 
-<!-- ## Wiki
+## Wiki
 
-Go to page [cASTD Wiki](https://depot.gril.usherbrooke.ca/lionel-tidjon/castd/wikis/home)
+Go to page [cASTD Wiki](./castd-tastd-documentation.md)
 
 
 ## Technical documentation
 
-The translation rules and the compilation approach are available [here](https://github.com/DiegoOliveiraUDES/astd-tech-report-27).-->
+The translation rules and the compilation approach are available [here](https://github.com/DiegoOliveiraUDES/astd-tech-report-27).
 
 ## Description
 
